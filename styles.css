@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f3f6fb; }
+body { margin: 0; min-width: 320px; }
+.page { min-height: 100vh; display: grid; place-items: center; padding: 32px 16px; }
+.calculator { width: min(100%, 520px); background: #fff; padding: 32px; border: 1px solid #e4e9f1; border-radius: 18px; box-shadow: 0 12px 40px rgba(20, 35, 65, .08); }
+.eyebrow { margin: 0 0 8px; color: #5269a5; font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+h1 { margin: 0; font-size: clamp(25px, 5vw, 32px); }
+.intro { color: #647087; line-height: 1.5; margin: 10px 0 26px; }
+.field { margin: 18px 0; }
+label { display: block; margin-bottom: 8px; font-weight: 650; font-size: 14px; }
+input { width: 100%; padding: 12px 13px; border: 1px solid #cbd4e2; border-radius: 9px; font: inherit; color: inherit; background: #fff; }
+input:focus { outline: 3px solid #dce6ff; border-color: #536fc1; }
+input[aria-invalid="true"] { border-color: #c33b43; }
+.error { color: #b4232c; margin: 6px 0 0; font-size: 13px; }
+button { width: 100%; margin-top: 8px; padding: 13px 16px; border: 0; border-radius: 9px; color: #fff; background: #294b9b; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #203e83; }
+button:focus-visible { outline: 3px solid #a9bcf3; outline-offset: 2px; }
+.results { margin-top: 24px; padding: 20px; background: #f5f7fc; border-radius: 12px; }
+.result-primary, .result-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.result-primary { display: block; padding-bottom: 16px; border-bottom: 1px solid #dfe5ef; }
+.result-primary span, .result-row span { color: #657087; font-size: 14px; }
+.result-primary strong { display: block; margin-top: 6px; font-size: 27px; color: #203e83; }
+.result-row { padding-top: 14px; font-size: 14px; }
+.result-row strong { text-align: right; }
+.hint, .disclaimer { color: #737e91; font-size: 12px; line-height: 1.5; }
+.hint { margin: 14px 0 0; }
+.disclaimer { margin: 18px 0 0; }
+@media (max-width: 420px) { .calculator { padding: 24px 18px; } .result-primary strong { font-size: 23px; } }
